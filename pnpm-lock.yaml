@@ -189,8 +189,8 @@ importers:
         specifier: ^2.0.4
         version: 2.0.4
       subset-font:
-        specifier: ^2.9.0
-        version: 2.9.0
+        specifier: ^2.10.0
+        version: 2.10.0
     devDependencies:
       '@arethetypeswrong/cli':
         specifier: ^0.18.5
@@ -1771,8 +1771,8 @@ packages:
       babel-plugin-macros:
         optional: true
 
-  subset-font@2.9.0:
-    resolution: {integrity: sha512-WJulQeFwbewrXIGcLJbSZFWI44fHW8gNRuPzLywfDL8w38IPRbN1JFxwG76aoohw9kcFdvjVIn2QmID1iy119A==}
+  subset-font@2.10.0:
+    resolution: {integrity: sha512-aXgsM9K4JxDzZtCE7YaYsFGDaMwok6mwDi0yyAFelpA5UwX7DAAk/UgDVxIIHBf1mt3aGLf4EWtcetEHMl82Ww==}
 
   sucrase@3.35.1:
     resolution: {integrity: sha512-DhuTmvZWux4H1UOnWMB3sk0sbaCVOoQZjv8u1rDoTV0HTdGem9hkAZtl4JZy8P2z4Bg0nT+YMeOFyVr4zcG5Tw==}
@@ -3145,7 +3145,7 @@ snapshots:
       client-only: 0.0.1
       react: 19.3.1
 
-  subset-font@2.9.0:
+  subset-font@2.10.0:
     dependencies:
       fontverter: 2.1.0
       harfbuzzjs: 1.6.4
